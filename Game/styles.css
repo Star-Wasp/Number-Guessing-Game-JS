@@ -1,0 +1,58 @@
+body {
+	background: linear-gradient(-45deg, #ff3c00, #ff0c69, #bf01d1, #60b6ec);
+	background-size: 400% 400%;
+	animation: gradient 15s ease infinite;
+	height: 100vh;
+}
+
+.font {
+    font-family: "Rubik Gemstones", system-ui !important;
+    font-weight: 400 !important;
+    font-style: normal !important;
+    color: black !important;
+}
+
+.level-select {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.start {
+    width: 600px !important;
+}
+
+.game {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.guess {
+    width: 60px;
+    height: 45px;
+}
+
+.submit {
+    color: black;
+    background-color: lightgray;
+    font-family: "Rubik Gemstones", system-ui !important;
+    font-weight: 400 !important;
+    font-style: normal !important;
+}
+
+.label {
+    font-family: "Rubik Gemstones", system-ui !important;
+    font-weight: 400 !important;
+    font-style: normal !important;
+    color: black !important;
+}
+
+button {
+    font-family: "Rubik Gemstones", system-ui !important;
+    font-weight: 400 !important;
+    font-style: normal !important;
+}
